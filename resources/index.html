@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教學資源連結牆</title>
+    <meta name="description" content="快速連結到學校官網、酷課雲與 Google Scholar 的教學資源牆。">
+    <!-- Google Fonts: Outfit for numbers/latin, Noto Sans TC for Chinese -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-decoration">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <a href="../index.html" class="home-btn" title="返回首頁">
+        <i data-lucide="home"></i>
+    </a>
+
+    <main class="container">
+        <header class="header">
+            <h1 id="main-title">教學資源連結牆</h1>
+            <p class="subtitle">Quick Access to Learning Resources</p>
+        </header>
+
+        <section class="links-grid">
+            <a href="https://www.ypu.edu.tw/" target="_blank" class="link-card" id="btn-school">
+                <div class="icon-box">
+                    <i data-lucide="school"></i>
+                </div>
+                <div class="text-box">
+                    <span class="label">學校官網</span>
+                    <span class="url">www.ypu.edu.tw</span>
+                </div>
+                <i data-lucide="external-link" class="arrow"></i>
+            </a>
+
+            <a href="https://cooc.tp.edu.tw/" target="_blank" class="link-card" id="btn-cooc">
+                <div class="icon-box">
+                    <i data-lucide="cloud"></i>
+                </div>
+                <div class="text-box">
+                    <span class="label">台北酷課雲</span>
+                    <span class="url">cooc.tp.edu.tw</span>
+                </div>
+                <i data-lucide="external-link" class="arrow"></i>
+            </a>
+
+            <a href="https://scholar.google.com.tw/" target="_blank" class="link-card" id="btn-scholar">
+                <div class="icon-box">
+                    <i data-lucide="graduation-cap"></i>
+                </div>
+                <div class="text-box">
+                    <span class="label">Google Scholar</span>
+                    <span class="url">scholar.google.com.tw</span>
+                </div>
+                <i data-lucide="external-link" class="arrow"></i>
+            </a>
+
+            <a href="https://ndltd.ncl.edu.tw/" target="_blank" class="link-card" id="btn-ndltd">
+                <div class="icon-box">
+                    <i data-lucide="file-text"></i>
+                </div>
+                <div class="text-box">
+                    <span class="label">碩博士論文網</span>
+                    <span class="url">ndltd.ncl.edu.tw</span>
+                </div>
+                <i data-lucide="external-link" class="arrow"></i>
+            </a>
+
+            <a href="https://www.ncl.edu.tw/" target="_blank" class="link-card" id="btn-ncl">
+                <div class="icon-box">
+                    <i data-lucide="library"></i>
+                </div>
+                <div class="text-box">
+                    <span class="label">國家圖書館</span>
+                    <span class="url">www.ncl.edu.tw</span>
+                </div>
+                <i data-lucide="external-link" class="arrow"></i>
+            </a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 教學資源連結牆</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

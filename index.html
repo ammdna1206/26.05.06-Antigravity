@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陳緣圓 的個人數位儀表板</title>
+    <meta name="description" content="陳緣圓老師的個人工作入口，包含數位名片、隨機抽點器與教學連結牆。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-decor">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+
+    <div class="main-container">
+        <header class="header">
+            <h1 class="user-name">陳緣圓</h1>
+            <p class="subtitle">數位工作儀表板</p>
+        </header>
+
+        <main class="dashboard-grid">
+            <a href="./card/index.html" class="dashboard-card">
+                <div class="icon-wrapper">
+                    <i data-lucide="contact-2"></i>
+                </div>
+                <div class="card-content">
+                    <h2>數位名片</h2>
+                    <p>個人簡介與聯繫方式</p>
+                </div>
+                <div class="arrow">
+                    <i data-lucide="chevron-right"></i>
+                </div>
+            </a>
+
+            <a href="./picker/index.html" class="dashboard-card">
+                <div class="icon-wrapper">
+                    <i data-lucide="users"></i>
+                </div>
+                <div class="card-content">
+                    <h2>課堂隨機抽點器</h2>
+                    <p>互動教學與隨機抽點工具</p>
+                </div>
+                <div class="arrow">
+                    <i data-lucide="chevron-right"></i>
+                </div>
+            </a>
+
+            <a href="./resources/index.html" class="dashboard-card">
+                <div class="icon-wrapper">
+                    <i data-lucide="layout-grid"></i>
+                </div>
+                <div class="card-content">
+                    <h2>教學資源連結牆</h2>
+                    <p>常用網站與教學資源匯整</p>
+                </div>
+                <div class="arrow">
+                    <i data-lucide="chevron-right"></i>
+                </div>
+            </a>
+        </main>
+
+        <footer class="footer">
+            <p id="current-date"></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

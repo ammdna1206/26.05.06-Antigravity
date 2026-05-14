@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陳緣圓 教師個人數位名片</title>
+    <meta name="description" content="陳緣圓老師的個人數位名片，專長教學型個案與行銷領域。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <a href="../index.html" class="home-btn" title="返回首頁">
+        <i data-lucide="home"></i>
+    </a>
+
+    <main class="container">
+        <div class="card glass" id="card">
+            <header class="profile-header">
+                <div class="avatar-container">
+                    <!-- 使用剛生成的圖片路徑，實際路徑會在執行時替換 -->
+                    <img src="avatar.png" alt="陳緣圓老師" class="avatar">
+                </div>
+                <h1 class="name">陳緣圓</h1>
+                <p class="title">專業講師 / 教案專家</p>
+            </header>
+
+            <section class="content-section">
+                <div class="section-item reveal">
+                    <div class="section-title">
+                        <i data-lucide="user" class="icon"></i>
+                        <span>關於我</span>
+                    </div>
+                    <p class="section-text">擅長寫教學型個案與行銷領域，致力於實戰經驗與理論的深度結合。</p>
+                </div>
+
+                <div class="section-item reveal">
+                    <div class="section-title">
+                        <i data-lucide="book-open" class="icon"></i>
+                        <span>教學理念</span>
+                    </div>
+                    <p class="section-text">「希望學生課堂上有所收穫」，這是我不變的初衷。透過案例引導，啟發學生的思辨能力。</p>
+                </div>
+            </section>
+
+            <footer class="contact-footer">
+                <div class="social-links">
+                    <a href="https://www.facebook.com/search/top/?q=陳緣圓" target="_blank" class="social-btn facebook" id="fb-link">
+                        <i data-lucide="facebook"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="mailto:ammdna1206@gmail.com" class="social-btn email">
+                        <i data-lucide="mail"></i>
+                        <span>Email</span>
+                    </a>
+                </div>
+                <div class="status-bar">
+                    <span class="status-item">
+                        <span class="pulse-dot"></span>
+                        LINE 即時通知中
+                    </span>
+                    <span class="status-sep">|</span>
+                    <span class="status-item">系統自動回覆已開啟</span>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // 初始化圖標
+        lucide.createIcons();
+    </script>
+</body>
+</html>

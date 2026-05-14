@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>豪華網頁抽點器 - 隨機挑選學生</title>
+    <meta name="description" content="一個專業、美觀且充滿動態效果的網頁抽點器，適合老師在課堂上使用。">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <a href="../index.html" class="home-btn" title="返回首頁">
+        <i data-lucide="home"></i>
+    </a>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <main class="container">
+        <div class="glass-card">
+            <button id="open-settings" class="settings-trigger" title="設定學生名單">⚙️</button>
+            <h1>Student Randomizer</h1>
+            
+            <div class="name-display-container">
+                <div id="name-display">準備開始</div>
+            </div>
+
+            <div class="controls">
+                <button id="start-btn" class="btn btn-primary">
+                    <span>開始抽點</span>
+                </button>
+                <button id="stop-btn" class="btn btn-stop">
+                    <span>停止</span>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Student List Modal -->
+    <div id="student-list-modal">
+        <div class="modal-content">
+            <h2>編輯學生名單</h2>
+            <p style="font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.5rem;">每行輸入一個名字</p>
+            <textarea id="student-input" placeholder="例如：
+王小明
+李小華
+張大山"></textarea>
+            <div class="modal-actions">
+                <button id="cancel-settings" class="btn btn-ghost" style="padding: 0.5rem 1rem;">取消</button>
+                <button id="save-settings" class="btn btn-primary" style="padding: 0.5rem 1rem;">儲存</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
