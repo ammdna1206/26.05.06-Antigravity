@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>豪華網頁抽點器 - 隨機挑選學生</title>
     <meta name="description" content="一個專業、美觀且充滿動態效果的網頁抽點器，適合老師在課堂上使用。">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=3">
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
@@ -25,15 +25,20 @@
                 <div id="name-display">準備開始</div>
             </div>
 
+            <p id="draw-status" class="draw-status" aria-live="polite"></p>
+
             <div class="controls">
                 <button id="start-btn" class="btn btn-primary">
-                    <span>開始抽點</span>
+                    <span id="start-label">開始抽點</span>
                 </button>
                 <button id="stop-btn" class="btn btn-stop">
                     <span>停止</span>
                 </button>
             </div>
-            <button id="clear-list" class="btn btn-ghost btn-clear" title="刪除這台裝置上儲存的名單" hidden>清除名單</button>
+            <div class="sub-controls">
+                <button id="restart-btn" class="btn btn-ghost btn-small" title="清除抽過的紀錄，所有人重新加入" hidden>重新開始</button>
+                <button id="clear-list" class="btn btn-ghost btn-small" title="刪除這台裝置上儲存的名單" hidden>清除名單</button>
+            </div>
         </div>
     </main>
 
@@ -53,6 +58,6 @@
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=3"></script>
 </body>
 </html>
