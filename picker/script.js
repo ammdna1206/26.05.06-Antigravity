@@ -7,13 +7,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const cancelSettingsBtn = document.getElementById('cancel-settings');
     const saveSettingsBtn = document.getElementById('save-settings');
     const studentInput = document.getElementById('student-input');
+    const clearListBtn = document.getElementById('clear-list');
 
     // Default student list
-    let students = [
+    const defaultStudents = [
         "學生 1", "學生 2", "學生 3", "學生 4", "學生 5",
         "學生 6", "學生 7", "學生 8", "學生 9", "學生 10",
         "學生 11", "學生 12", "學生 13", "學生 14", "學生 15"
     ];
+    let students = [...defaultStudents];
 
     let shuffleInterval = null;
     let isShuffling = false;
@@ -22,6 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const savedStudents = localStorage.getItem('studentList');
     if (savedStudents) {
         students = JSON.parse(savedStudents);
+        clearListBtn.hidden = false;
     }
     studentInput.value = students.join('\n');
 
@@ -82,9 +85,21 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         students = inputLines;
         localStorage.setItem('studentList', JSON.stringify(students));
+        clearListBtn.hidden = false;
         settingsModal.classList.remove('open');
         nameDisplay.textContent = "名單已更新";
         nameDisplay.classList.remove('selected');
+    });
+
+    // Remove the saved list from this browser and go back to the defaults
+    clearListBtn.addEventListener('click', () => {
+        if (isShuffling) stopShuffling();
+        localStorage.removeItem('studentList');
+        students = [...defaultStudents];
+        studentInput.value = students.join('\n');
+        nameDisplay.textContent = '已清除';
+        nameDisplay.classList.remove('selected');
+        clearListBtn.hidden = true;
     });
 
     // Close modal on click outside

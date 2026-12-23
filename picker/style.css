@@ -244,6 +244,16 @@ textarea {
     background: rgba(255, 255, 255, 0.05);
 }
 
+.btn-clear {
+    margin: 1.5rem auto 0;
+    padding: 0.6rem 1.25rem;
+    font-size: 0.95rem;
+}
+
+.btn-clear[hidden] {
+    display: none;
+}
+
 /* Home Button */
 .home-btn {
     position: fixed;
